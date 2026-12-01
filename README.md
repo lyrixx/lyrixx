@@ -15,10 +15,14 @@
 * 🎵 I'm **[Symfony](https://github.com/symfony/symfony) Core Team Member**
 * 🤖 I contribute a lot to [symfony/ai](https://github.com/symfony/ai)
 * 🦫 I maintain [jolicode/castor](https://github.com/jolicode/castor)
-* 🐟 I maintain [jolicode/docker-starter](https://github.com/jolicode/docker-starter)
-* ⏱ I maintain [beberlei/metrics](https://github.com/beberlei/metrics)
 * :vhs: I maintain [gitonomy/gitlib](https://github.com/gitonomy/gitlib)
+* 🐟 I maintain [jolicode/docker-starter](https://github.com/jolicode/docker-starter)
+* 🔤 I maintain [jolicode/JoliTypo](https://github.com/jolicode/JoliTypo)
+* ⏱ I maintain [beberlei/metrics](https://github.com/beberlei/metrics)
 * ☁ I maintain [FriendsOfPHP/consul-php-sdk](https://github.com/FriendsOfPHP/consul-php-sdk)
+* 🔍 I maintain [lyrixx/composer-diff](https://github.com/lyrixx/composer-diff)
+* 🕸 I maintain [lyrixx/php-wasm-builder](https://github.com/lyrixx/php-wasm-builder), to build PHP as WebAssembly
+* 🖥 I maintain [lyrixx/nativella](https://github.com/lyrixx/nativella), to run a PHP app as a desktop or mobile app
 * and I contribute to many other projects, such as
   * [Demo app for the new symfony/workflow component](https://github.com/lyrixx/SFLive-Paris2016-Workflow)
   * [Demo app for Symfony Messenger + Mercure](https://github.com/lyrixx/async-messenger-mercure)

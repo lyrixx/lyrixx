@@ -1,11 +1,11 @@
 ### Hi there 👋
 
-* 🏢 I work [**@jolicode**](http://github.com/jolicode) as a developer / ops
+* 🏢 I work [**@jolicode**](http://github.com/jolicode) as a tech lead / trainer / ops
 * 🏢 I work [**@redirectionio**](http://github.com/redirectionio) as a Tech Lead // Architect
 * 🔭 I use PHP (Symfony), Golang, Rust, and JavaScript/TypeScript (React)
 * 🛠 I like working with PostgreSQL, RabbitMQ, Redis, Clickhouse, Elasticsearch
-* ⌨ I do OPS with Docker, Ansible, Terraform and I used to use Consul, Packer, and Chef
-* 🎞 I give [some talks](https://speakerdeck.com/lyrixx)
+* ⌨ I do OPS with Docker, Ansible, Terraform, K8S and I used to use Consul, Packer, and Chef
+* 🎞 I give [some talks](https://blog.lyrixx.info/talks/)
 * ✍ I write on [my blog](https://blog.lyrixx.info/) and on the [JoliCode blog](https://jolicode.com/equipe/gregoire-pineau)
 * 🇫🇷 I'm French, But I can speak 🇬🇧
 * 👨 he/him
